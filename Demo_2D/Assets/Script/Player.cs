@@ -5,8 +5,8 @@ using UnityEngine;
 
 public class Player : MonoBehaviour
 {
-    float moveForce =5f;
-    float jumpForce =200f;
+    [SerializeField] private float moveForce = 5f;
+    [SerializeField] private float jumpForce = 200f;
     private Rigidbody2D rb;
     private SpriteRenderer spriteRenderer;
     private Animator anim;

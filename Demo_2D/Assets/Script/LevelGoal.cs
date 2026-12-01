@@ -5,6 +5,7 @@ using UnityEngine;
 public class LevelGoal : MonoBehaviour
 {
     private bool isWon = false;
+    [SerializeField] private GameObject winPanel;
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))
@@ -13,6 +14,7 @@ public class LevelGoal : MonoBehaviour
             if(collision.gameObject.GetComponent<Collector>().Apples >= 3)
             {
                 isWon = true;
+                winPanel.SetActive(true);
                 Debug.Log("Level Complete!");
             }
             else
