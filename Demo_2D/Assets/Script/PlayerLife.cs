@@ -11,6 +11,7 @@ public class PlayerLife : MonoBehaviour
     private Rigidbody2D rb;
     private Animator anim;
     [SerializeField] private float deathY = -10f;
+    [SerializeField] private GameObject losePanel;
     private int currentLives = 3;
     public int CurrentLives { get { return currentLives; } }
     private bool isDead = false; 
@@ -42,6 +43,19 @@ public class PlayerLife : MonoBehaviour
             }
         }
     }
+    public bool TryHeal()
+    {
+        if(currentLives < 3&&!isDead)
+        {
+            currentLives++;
+            if(HealthChanged != null)
+            {
+                HealthChanged(currentLives);
+            }
+            return true;
+        }
+        return false;
+    }
     private void Die()
     {
         if (isDead) return; 
@@ -49,6 +63,13 @@ public class PlayerLife : MonoBehaviour
         
         rb.bodyType = RigidbodyType2D.Static;
         anim.SetTrigger("death");
+    }
+    public void showLosePanel()
+    {
+        if (losePanel != null)
+        {
+            losePanel.SetActive(true);
+        }
     }
     public void RestartLevel()
     {
