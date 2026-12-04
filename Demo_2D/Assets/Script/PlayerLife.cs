@@ -12,6 +12,7 @@ public class PlayerLife : MonoBehaviour
     private Animator anim;
     [SerializeField] private float deathY = -10f;
     [SerializeField] private GameObject losePanel;
+    [SerializeField] private LevelFlow levelFlow;
     private int currentLives = 3;
     public int CurrentLives { get { return currentLives; } }
     private bool isDead = false; 
@@ -59,6 +60,7 @@ public class PlayerLife : MonoBehaviour
     private void Die()
     {
         if (isDead) return; 
+        if(!levelFlow.TryLose()) return;
         isDead = true;
         
         rb.bodyType = RigidbodyType2D.Static;

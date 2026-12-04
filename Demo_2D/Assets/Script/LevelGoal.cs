@@ -1,25 +1,26 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class LevelGoal : MonoBehaviour
 {
-    private bool isWon = false;
+    [SerializeField] private LevelFlow levelFlow;
     [SerializeField] private GameObject winPanel;
+    [SerializeField] private Text levelHint;
+    private const int requiredApples = 3;
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            if(isWon) return;
-            if(collision.gameObject.GetComponent<Collector>().Apples >= 3)
+            int appleCount = collision.GetComponent<Collector>().Apples; 
+            if(appleCount< requiredApples)
             {
-                isWon = true;
-                winPanel.SetActive(true);
-                Debug.Log("Level Complete!");
+                levelHint.text = "还差 " + (requiredApples - appleCount) + " 个苹果才能完成关卡!";
             }
-            else
+            else if(appleCount >= requiredApples && levelFlow.TryWin())
             {
-                Debug.Log("Collect more apples to complete the level!");
+                winPanel.SetActive(true);
             }
         }
     }
