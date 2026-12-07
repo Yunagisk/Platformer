@@ -1,0 +1,1293 @@
+fileFormatVersion: 2
+guid: 9974bf5a0a415359ab2b343d87784cce
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 192
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wizard_00
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 853
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fa2dc3cde8b5416ade506e5088d5e68
+      internalID: 2141379644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_01
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 853
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81e662cbd3dd5a12a1e8067cef3f5a2f
+      internalID: 31875787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_02
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 853
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0423fed8e4da5143b684233bb438af0a
+      internalID: 69467864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_03
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 853
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6f283fb24b95ff3a95506949fc363a1
+      internalID: 1458734075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_04
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 853
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b81025d0fa2b51e5a518dc619c44a5b3
+      internalID: 940582352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_05
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 853
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e70e61e0ca05a0795082217f033d22c
+      internalID: 242279966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_06
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 853
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8a5be288747584cae032f74a5c7f286
+      internalID: 1487257128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_07
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 853
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a959f83195358abb18d098d7b1f40fb
+      internalID: 714448771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_08
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 853
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd7f18f57ea05ee3b4f9a22b7c852c47
+      internalID: 1568610549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_09
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 853
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2184b0294e4537b95fcd327437c20ef
+      internalID: 1108888322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_10
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 853
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a711e11f34ad51eb9f91b13fc0313231
+      internalID: 655483167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_11
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 671
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6503cae329055c70a07726dc1ec1b2e9
+      internalID: 1694747363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_12
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 671
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 742ba7d5208d524c9e9f798701bd3c84
+      internalID: 1949018069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_13
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 671
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36735f4e94dd5901b2ef39f628d4ae06
+      internalID: 913530702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_14
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 671
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0df4eec2cdb55c78e9dac4b057e19c0
+      internalID: 1625247468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_15
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 671
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65b94359777256f28ab1474b2bdff87a
+      internalID: 1706640217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_16
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 671
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e01e570c8dcc519294af3ca96f9ed8d6
+      internalID: 1612601100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_17
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 671
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75d4fcb575e2587eaebca0e290a439a9
+      internalID: 1976892597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_18
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 671
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8ee0ae7c6035668a093410a97e6858f
+      internalID: 1223559911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_19
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 671
+        width: 95
+        height: 168
+      alignment: 9
+      pivot: {x: 0.46583851, y: 0.01398601}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae963ec9022f56679e0508d54d0d4a45
+      internalID: 781598409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_00
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 671
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 920aad7a1e12583bace0630aac93b406
+      internalID: 302689658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_01
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 671
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30c0482517a1536d8bb7225f9cd3ce8e
+      internalID: 817907749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_02
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 489
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ae42af7919d5f7bada3a26b25774619
+      internalID: 182725367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_03
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 489
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bef58c010a7527db89c25c4b94a5875
+      internalID: 2079283392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_04
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 489
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7a5d35cd9e45128b78a1814b3140209
+      internalID: 665178972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_05
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 489
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20762cdc2d5b52bab9d0612114c420bc
+      internalID: 544615644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_06
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 489
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9f2e89eb5ec583c87f45ad68a18ed81
+      internalID: 1777526942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_07
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 489
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b5d7ca016eb57cfa06ae4dbd454a4a7
+      internalID: 1801288864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_08
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 489
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04234de68f78520fb1653301b0c2b694
+      internalID: 69422566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_09
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 489
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0b0b3f34ce85c32b5fa1f79370fc024
+      internalID: 1085322227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_10
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 489
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01a9d8b7dae15e83b0193210c6521b68
+      internalID: 27908279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_11
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 489
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b853e6b9f07c5e73913bd3b092da14fa
+      internalID: 945022649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_12
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 489
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 816756fb0dc858f098febaf8a70db8dd
+      internalID: 23549691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_13
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 307
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca985cb19aec5bc1a4bebafb2dbd2960
+      internalID: 1251499185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomFan_14
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 307
+        width: 160
+        height: 168
+      alignment: 9
+      pivot: {x: 0.96337580, y: 0.00911854}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 162bbd1494f75d6e9ae169eba2e88978
+      internalID: 371965204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_00
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 313
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a58ef5307d55417a2e4751affe88718
+      internalID: 1515777875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_01
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 313
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d4add6fd6fb588f8a457a09ba5dd57d
+      internalID: 1296751983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_02
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 313
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 586cfb78a6c55b2d8b8b916422a482f2
+      internalID: 1483537272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_03
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 313
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5212ee6444fc592abb87deef9a45ae4c
+      internalID: 1376972388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_04
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 313
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47dbd2d2326f5aeea6a09029837a9dea
+      internalID: 1205588690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_05
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 313
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6539c66b178517d9e8889466a0d43b2
+      internalID: 911449190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_06
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 313
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85fe242a95d95906b668e28801815e34
+      internalID: 100541482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_07
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 313
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 935ae486545d5aa185bf6fa88283f0be
+      internalID: 324723846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_08
+      rect:
+        serializedVersion: 2
+        x: 1823
+        y: 313
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3b7dfddd1405c8bb92c9d605d876336
+      internalID: 867688413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_09
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 131
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aa6bb554e02567eb732f924817a8cfe
+      internalID: 1789311829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_10
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 131
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68ad16c4485a5af590ee0baa8041c440
+      internalID: 1756174020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_11
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 131
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97222eab1a735b49a8e67b97657529e1
+      internalID: 388116139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_12
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 131
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a7fe1eaebfd5c73ac2a00e731082243
+      internalID: 1786765802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_13
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 131
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd5b087cef35a368b55a20bd40b1e6b
+      internalID: 752201863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BloomBud_14
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 131
+        width: 168
+        height: 162
+      alignment: 9
+      pivot: {x: 0.96465390, y: 0.00763359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6258d94ed6645eb3a1d01f50970cb17f
+      internalID: 1649989966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Halo
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 143
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.50000000, y: 0.50000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776f0827991d58478ad92156ca054993
+      internalID: 2003765287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spore
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 143
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.50000000, y: 0.50000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c2e95313c2f5ba192041d0859d88050
+      internalID: 204379441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shadow
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 143
+        width: 150
+        height: 150
+      alignment: 9
+      pivot: {x: 0.50000000, y: 0.50000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f5921a7efe25b1490b0cba37e34fd9c
+      internalID: 525935015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Wizard_00: 2141379644
+      Wizard_01: 31875787
+      Wizard_02: 69467864
+      Wizard_03: 1458734075
+      Wizard_04: 940582352
+      Wizard_05: 242279966
+      Wizard_06: 1487257128
+      Wizard_07: 714448771
+      Wizard_08: 1568610549
+      Wizard_09: 1108888322
+      Wizard_10: 655483167
+      Wizard_11: 1694747363
+      Wizard_12: 1949018069
+      Wizard_13: 913530702
+      Wizard_14: 1625247468
+      Wizard_15: 1706640217
+      Wizard_16: 1612601100
+      Wizard_17: 1976892597
+      Wizard_18: 1223559911
+      Wizard_19: 781598409
+      BloomFan_00: 302689658
+      BloomFan_01: 817907749
+      BloomFan_02: 182725367
+      BloomFan_03: 2079283392
+      BloomFan_04: 665178972
+      BloomFan_05: 544615644
+      BloomFan_06: 1777526942
+      BloomFan_07: 1801288864
+      BloomFan_08: 69422566
+      BloomFan_09: 1085322227
+      BloomFan_10: 27908279
+      BloomFan_11: 945022649
+      BloomFan_12: 23549691
+      BloomFan_13: 1251499185
+      BloomFan_14: 371965204
+      BloomBud_00: 1515777875
+      BloomBud_01: 1296751983
+      BloomBud_02: 1483537272
+      BloomBud_03: 1376972388
+      BloomBud_04: 1205588690
+      BloomBud_05: 911449190
+      BloomBud_06: 100541482
+      BloomBud_07: 324723846
+      BloomBud_08: 867688413
+      BloomBud_09: 1789311829
+      BloomBud_10: 1756174020
+      BloomBud_11: 388116139
+      BloomBud_12: 1786765802
+      BloomBud_13: 752201863
+      BloomBud_14: 1649989966
+      Halo: 2003765287
+      Spore: 204379441
+      Shadow: 525935015
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
