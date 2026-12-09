@@ -5,8 +5,16 @@ using UnityEngine;
 
 public class Player : MonoBehaviour
 {
-    [SerializeField] private float moveForce = 5f;
-    [SerializeField] private float jumpForce = 200f;
+    [SerializeField] private float moveSpeed = 5f;
+    [SerializeField] private float jumpSpeed = 5.5f;
+    [SerializeField] private float jumpBufferTime = 0.1f;
+    [SerializeField] private float coyoteTime = 0.1f;
+    [SerializeField] private LayerMask groundLayer;
+    private CapsuleCollider2D bodyCollider;
+    private ContactFilter2D groundFilter;
+    private float jumpBufferedUntil = -1;
+    private float canJumpUntil = -1;
+    private bool jumpUsed;
     private Rigidbody2D rb;
     private SpriteRenderer spriteRenderer;
     private Animator anim;
@@ -18,54 +26,54 @@ public class Player : MonoBehaviour
         rb= GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         anim = GetComponentInChildren<Animator>();
+        bodyCollider = GetComponent<CapsuleCollider2D>();
+        groundFilter.SetLayerMask(groundLayer);
+        groundFilter.SetNormalAngle(45f, 135f);
     }
-
-    // Update is called once per frame
     void Update()
     {
         dirX = Input.GetAxisRaw("Horizontal");
-        Move();
-        Jump();
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            jumpBufferedUntil = Time.time + jumpBufferTime;
+        }
         MoveAnimation();
     }
     void FixedUpdate()
     {
-        
+        Move();
+        UpdateJump();
     }
     void Move()
     {
-        rb.velocity = new Vector2(dirX * moveForce, rb.velocity.y);
+        rb.velocity = new Vector2(dirX * moveSpeed, rb.velocity.y);
 
         if (dirX > 0) spriteRenderer.flipX = false;
         if (dirX < 0) spriteRenderer.flipX = true;
     }
-    void Jump()
+    private void UpdateJump()
     {
-        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
+        bool touchingFloor = bodyCollider.IsTouching(groundFilter);
+        if (touchingFloor && rb.velocity.y <= 0.01f)
         {
-            rb.AddForce(Vector2.up * jumpForce);
+            jumpUsed = false;
+        }
+        isGrounded = touchingFloor && !jumpUsed;
+
+        if (isGrounded)
+        {
+            canJumpUntil = Time.time + coyoteTime;
+        }
+
+        bool hasJumpInput = Time.time <= jumpBufferedUntil;
+        bool canStillJump = Time.time <= canJumpUntil;
+
+        if (hasJumpInput && canStillJump && !jumpUsed)
+        {
+            rb.velocity = new Vector2(rb.velocity.x, jumpSpeed);
+            jumpUsed = true;
             isGrounded = false;
-        }
-    }
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("Ground"))
-        {
-            isGrounded = true;
-        }
-    }
-    private void OnCollisionStay2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("Ground"))
-        {
-            isGrounded = true;
-        }
-    }
-    private void OnCollisionExit2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("Ground"))
-        {
-            isGrounded = false;
+            jumpBufferedUntil = -1;
         }
     }
     private void MoveAnimation()
