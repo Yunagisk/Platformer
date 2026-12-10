@@ -10,32 +10,32 @@ public class Player : MonoBehaviour
     [SerializeField] private float jumpBufferTime = 0.1f;
     [SerializeField] private float coyoteTime = 0.1f;
     [SerializeField] private LayerMask groundLayer;
-    private CapsuleCollider2D bodyCollider;
-    private ContactFilter2D groundFilter;
-    private float jumpBufferedUntil = -1;
-    private float canJumpUntil = -1;
-    private bool jumpUsed;
     private Rigidbody2D rb;
+    private CapsuleCollider2D bodyCollider;
     private SpriteRenderer spriteRenderer;
+    private ContactFilter2D contactFilter;
     private Animator anim;
 
     private bool isGrounded;
+    private bool jumpUsed;
+    private float jumpBufferUntil=-1f;
+    private float coyoteTimeUntil=-1f;
     private float dirX = 0f;
     void Start()
     {
         rb= GetComponent<Rigidbody2D>();
+        bodyCollider = GetComponent<CapsuleCollider2D>();
+        contactFilter.SetLayerMask(groundLayer);
+        contactFilter.SetNormalAngle(45f, 135f);
         spriteRenderer = GetComponentInChildren<SpriteRenderer>();
         anim = GetComponentInChildren<Animator>();
-        bodyCollider = GetComponent<CapsuleCollider2D>();
-        groundFilter.SetLayerMask(groundLayer);
-        groundFilter.SetNormalAngle(45f, 135f);
     }
     void Update()
     {
         dirX = Input.GetAxisRaw("Horizontal");
-        if (Input.GetKeyDown(KeyCode.Space))
+        if(Input.GetKeyDown(KeyCode.Space))
         {
-            jumpBufferedUntil = Time.time + jumpBufferTime;
+            jumpBufferUntil = Time.time + jumpBufferTime;
         }
         MoveAnimation();
     }
@@ -53,27 +53,22 @@ public class Player : MonoBehaviour
     }
     private void UpdateJump()
     {
-        bool touchingFloor = bodyCollider.IsTouching(groundFilter);
-        if (touchingFloor && rb.velocity.y <= 0.01f)
+        bool wasGrounded = isGrounded;
+        isGrounded=bodyCollider.IsTouching(contactFilter);
+        if(isGrounded&&(!wasGrounded||rb.velocity.y<=0.01f))
         {
             jumpUsed = false;
         }
-        isGrounded = touchingFloor && !jumpUsed;
-
-        if (isGrounded)
+        if(isGrounded&&!jumpUsed)
         {
-            canJumpUntil = Time.time + coyoteTime;
+            coyoteTimeUntil = Time.time + coyoteTime;
         }
-
-        bool hasJumpInput = Time.time <= jumpBufferedUntil;
-        bool canStillJump = Time.time <= canJumpUntil;
-
-        if (hasJumpInput && canStillJump && !jumpUsed)
+        if(jumpBufferUntil > Time.time && coyoteTimeUntil > Time.time)
         {
             rb.velocity = new Vector2(rb.velocity.x, jumpSpeed);
             jumpUsed = true;
-            isGrounded = false;
-            jumpBufferedUntil = -1;
+            jumpBufferUntil=-1f;
+            coyoteTimeUntil=-1f;
         }
     }
     private void MoveAnimation()
