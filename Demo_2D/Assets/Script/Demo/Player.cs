@@ -48,8 +48,8 @@ public class Player : MonoBehaviour
     {
         rb.velocity = new Vector2(dirX * moveSpeed, rb.velocity.y);
 
-        if (dirX > 0) spriteRenderer.flipX = false;
-        if (dirX < 0) spriteRenderer.flipX = true;
+        if (dirX < 0) spriteRenderer.flipX = false;
+        if (dirX > 0) spriteRenderer.flipX = true;
     }
     private void UpdateJump()
     {

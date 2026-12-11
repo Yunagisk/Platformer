@@ -34,3 +34,5 @@
 jumpUsed用于修复由于fixedupdate按照物理步更新导致isGround的true状态可能留存到下一次检测但实际已经起跳引起的快速按两次可以进行二段跳的问题
 26.12.10
 斜着落到平台圆角时碰撞体可能把角色稍微向上托导致rb.velocity.y>0.01接跳被拒绝,引入wasGround和isGround进行连续两个物理帧比较，判断为刚落地时再触发跳跃机会重置，优化跳跃手感
+26.12.11
+换上小骑士的动画待机，接入playerFall和playerLand两个动画状态
