@@ -5,8 +5,8 @@ using UnityEngine;
 
 public class Player : MonoBehaviour
 {
-    [SerializeField] private float moveSpeed = 5f;
-    [SerializeField] private float jumpSpeed = 5.5f;
+    [SerializeField] private float moveSpeed = 8.3f;
+    [SerializeField] private float jumpSpeed = 15.7f;
     [SerializeField] private float jumpBufferTime = 0.1f;
     [SerializeField] private float coyoteTime = 0.1f;
     [SerializeField] private LayerMask groundLayer;
@@ -18,8 +18,10 @@ public class Player : MonoBehaviour
 
     private bool isGrounded;
     private bool jumpUsed;
+    private bool jumpHeld;
     private float jumpBufferUntil=-1f;
     private float coyoteTimeUntil=-1f;
+    private float jumpStartTime;
     private float dirX = 0f;
     void Start()
     {
@@ -33,6 +35,7 @@ public class Player : MonoBehaviour
     void Update()
     {
         dirX = Input.GetAxisRaw("Horizontal");
+        jumpHeld = Input.GetKey(KeyCode.Space);
         if(Input.GetKeyDown(KeyCode.Space))
         {
             jumpBufferUntil = Time.time + jumpBufferTime;
@@ -67,8 +70,21 @@ public class Player : MonoBehaviour
         {
             rb.velocity = new Vector2(rb.velocity.x, jumpSpeed);
             jumpUsed = true;
+            jumpStartTime = Time.time;
             jumpBufferUntil=-1f;
             coyoteTimeUntil=-1f;
+        }
+        float elapsed = Time.time - jumpStartTime;
+        if(jumpUsed&&rb.velocity.y > 0f)
+        {
+            if (elapsed >= 0.08f&&!jumpHeld)
+            {
+                rb.velocity = new Vector2(rb.velocity.x, 0);
+            }
+            else if(elapsed<0.2f)
+            {
+                rb.AddForce(-Physics2D.gravity * rb.gravityScale * rb.mass);
+            }
         }
     }
     private void MoveAnimation()
