@@ -7,6 +7,7 @@ public class Player : MonoBehaviour
 {
     [SerializeField] private float moveSpeed = 8.3f;
     [SerializeField] private float jumpSpeed = 15.7f;
+    [SerializeField] private float maxFallSpeed=7.62f;
     [SerializeField] private float jumpBufferTime = 0.1f;
     [SerializeField] private float coyoteTime = 0.1f;
     [SerializeField] private LayerMask groundLayer;
@@ -46,6 +47,7 @@ public class Player : MonoBehaviour
     {
         Move();
         UpdateJump();
+        limitFallSpeed();
     }
     void Move()
     {
@@ -102,6 +104,13 @@ public class Player : MonoBehaviour
                 anim.SetInteger("state", 2); // Jump
             else
                 anim.SetInteger("state", 3); // Fall
+        }
+    }
+    private void limitFallSpeed()
+    {
+        if(rb.velocity.y < -maxFallSpeed)
+        {
+            rb.velocity = new Vector2(rb.velocity.x, -maxFallSpeed);
         }
     }
 }

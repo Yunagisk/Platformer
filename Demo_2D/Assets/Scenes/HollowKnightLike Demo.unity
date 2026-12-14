@@ -133,6 +133,7 @@ GameObject:
   - component: {fileID: 13554091}
   - component: {fileID: 13554090}
   - component: {fileID: 13554089}
+  - component: {fileID: 13554092}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -208,12 +209,26 @@ Transform:
   m_GameObject: {fileID: 13554088}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.79999924, y: 0.77999973, z: -9.674411}
+  m_LocalPosition: {x: -29.86, y: 10.54, z: -9.427}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 795886095}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &13554092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 13554088}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f24d6ebdad9f0840a72bffee53596ae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  target: {fileID: 795886095}
+  smoothSpeed: 0.25
 --- !u!1 &90261987
 GameObject:
   m_ObjectHideFlags: 0
@@ -399,6 +414,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   moveSpeed: 4
   jumpSpeed: 6
+  maxFallSpeed: 7.62
   jumpBufferTime: 0.2
   coyoteTime: 0.2
   groundLayer:
@@ -427,7 +443,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
@@ -480,7 +496,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 430769607}
-  - {fileID: 13554091}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &836583815
@@ -27313,4 +27328,5 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 90261989}
+  - {fileID: 13554091}
   - {fileID: 795886095}
