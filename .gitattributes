@@ -1,0 +1,16 @@
+# 统一换行符：仓库内和工作区都使用 LF（Unix 风格）
+# text=auto 会让 Git 自动识别文本/二进制文件，PNG 等二进制文件不会被转换
+* text=auto eol=lf
+
+# Unity 生成的文本资源（显式声明为文本，避免被误判）
+*.meta text eol=lf
+*.asset text eol=lf
+*.controller text eol=lf
+*.anim text eol=lf
+*.mat text eol=lf
+*.prefab text eol=lf
+*.unity text eol=lf
+*.shader text eol=lf
+*.cs text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
