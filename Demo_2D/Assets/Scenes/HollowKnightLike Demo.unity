@@ -499,18 +499,29 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
-  dustPrefab: {fileID: 8769498943456897074, guid: 8e8ab9777b94a47488c46ab98a423c47, type: 3}
-  dustOffset: {x: 0.4, y: -0.1}
-  dustScale: 1
+  wallJumpDustPrefab: {fileID: 8769498943456897074, guid: 8e8ab9777b94a47488c46ab98a423c47, type: 3}
+  wallJumpDustOffset: {x: 0.4, y: -0.1}
+  wallJumpDustScale: 1
   runDust: {fileID: 805845307}
   jumpDustRight: {fileID: 1900000113}
   jumpDustLeft: {fileID: 1900000123}
   jumpTrail: {fileID: 1900000133}
   jumpDustRightCount: 8
   jumpDustLeftCount: 8
+  diagonalOppositeDustCount: 8
   jumpTrailDuration: 0.15
   jumpPuff: {fileID: 1900000204}
   jumpPuffOffset: {x: 0, y: -0.35}
+  dashBurst: {fileID: 100003, guid: b4e9c1d27a6f4b3e9d8c5a1f2e7b6c90, type: 3}
+  dashBurstOffset: {x: -1.36, y: -0.13}
+  dashBurstScale: 0.74
+  dashBurstDrift: -0.5
+  backDashPrefab: {fileID: 100003, guid: 7b4a0d35e2c94f1ea8b3c6d590f1724e, type: 3}
+  backDashOffset: {x: 0.16, y: -0.42}
+  backDashScale: 0.74
+  dashAsh: {fileID: 4399020418113127829, guid: 5c9e7a21d6f34b0c8a2e4f7b1d9c0368, type: 3}
+  dashAshOffset: {x: -0.15, y: -0.4}
+  dashAshScale: 1
 --- !u!50 &795886093
 Rigidbody2D:
   serializedVersion: 4
@@ -35771,13 +35782,6 @@ ParticleSystemRenderer:
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
   m_MaskInteraction: 0
---- !u!1660057539 &9223372036854775807
-SceneRoots:
-  m_ObjectHideFlags: 0
-  m_Roots:
-  - {fileID: 90261989}
-  - {fileID: 13554091}
-  - {fileID: 795886095}
 --- !u!1 &1900000201
 GameObject:
   m_ObjectHideFlags: 0
@@ -35883,6 +35887,14 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 32ae9228e64213a0aeab3c0b9270d46e, type: 3}
   - {fileID: 21300000, guid: 73bcb9f38b86261a405bd9e309500c83, type: 3}
   framesPerSecond: 20
-  tint: {r: 0.27703288, g: 0.30660126, b: 0.44852942, a: 1}
-  anglePerHorizontalSpeed: -3
+  tint: {r: 0.30588236, g: 0.32941177, b: 0.41176474, a: 0.41960785}
+  anglePerHorizontalSpeed: -5
   baseAngle: 2.6
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 90261989}
+  - {fileID: 13554091}
+  - {fileID: 795886095}
+  - {fileID: 1900000202}
