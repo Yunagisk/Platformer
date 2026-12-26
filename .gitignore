@@ -20,6 +20,9 @@ MemoryCaptures/
 *.pdb.meta
 *.booproj
 
+# ===== 本地参考资料 / 示例（保留在本地，不提交）=====
+/Docs/
+
 # ===== 教程参考资料（约 260MB，不建议上传 GitHub）=====
 /Source/
 *.zip
