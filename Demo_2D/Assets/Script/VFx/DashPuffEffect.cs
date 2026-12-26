@@ -19,8 +19,13 @@ public class DashPuffEffect : MonoBehaviour
     [SerializeField] private Color tint = Color.white;
 
     [Header("播放结束")]
-    [Tooltip("播放完最后一帧后销毁整个物体（官方每次冲刺都会 Spawn 一个新的）")]
+    [Tooltip("播放完最后一帧后销毁整个物体（非池化时使用；池化实例由 ConfigureForPool 关闭）")]
     [SerializeField] private bool destroyWhenFinished = true;
+
+    /// <summary>
+    /// 当前是否正在播放，供对象池筛选可复用的实例。
+    /// </summary>
+    public bool IsPlaying => playing;
 
     private float timer;
     private int frameIndex = -1;
@@ -59,6 +64,15 @@ public class DashPuffEffect : MonoBehaviour
         playing = true;
         spriteRenderer.sprite = frames[0];
         spriteRenderer.enabled = true;
+    }
+
+    /// <summary>
+    /// 把实例切换为对象池复用模式：播放结束后只隐藏，不销毁自身。
+    /// </summary>
+    public void ConfigureForPool()
+    {
+        destroyWhenFinished = false;
+        Hide();
     }
 
     public void Hide()
